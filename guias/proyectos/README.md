@@ -31,6 +31,11 @@ Facilitar el seguimiento comercial del productor hacia sus puntos de venta: qué
 entregó, a quién y cuándo. El productor registra sus operaciones; el punto de venta es su cliente
 comercial y el Centro valida la incorporación de participantes y acompaña las asesorías. Los
 antecedentes relevantes son productos, cantidades, fechas y la distinción entre pedido, venta
-y entrega. Stock, rotación y ventas al consumidor quedan fuera del alcance.
+y entrega. El productor puede registrar sus propias existencias. Los registros de entregas no
+permiten conocer el stock actual, la rotación ni las ventas al consumidor de los comercios.
 
 [Infografía de Yo Compro Local](infografias/infografia-yo-compro-local-gptimage.png)
+
+[Propuestas de interfaz del docente · 27/10/2026](yo-compro-local/propuestas-ui/2026-10-27/README.md):
+alternativas elaboradas por Diego Obando como apoyo al diseño del equipo, con imágenes, prompts
+y registro de su evolución hacia la identidad de marca del proyecto.

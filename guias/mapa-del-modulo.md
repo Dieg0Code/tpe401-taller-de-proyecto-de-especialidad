@@ -146,6 +146,7 @@ de software, qué hace y quién lo usa.
 
 - **Formato para completar:** [Presentación Elevator Pitch (PowerPoint)](../docs/aula-virtual/formatos/Formato%20Presentaci%C3%B3n%20Elevator%20Pitch.pptx).
 - **Instructivo:** [Elaboración del pitch (PDF)](../docs/aula-virtual/instructivos/Instructivo%20Elevator%20Pitch.pdf).
+- **Apoyo visual:** [Qué es el elevator pitch y cómo prepararlo](infografias/infografia-elevator-pitch-gptimage.png).
 - **Pauta:** [Entregable I (PDF)](../docs/aula-virtual/pautas/2.%20Pauta%20de%20Revisi%C3%B3n%20Entregable%20Unidad%20I%20TPE401.pdf).
 
 Una presentación oral del proyecto:
