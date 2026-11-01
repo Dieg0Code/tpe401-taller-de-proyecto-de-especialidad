@@ -15,6 +15,10 @@ cálculo mediante un servicio de ejemplo.
 
 [Infografía del sistema de costos](infografias/infografia-sistema-de-costos-gptimage.png)
 
+[Siguientes pasos del equipo de costos](sistema-de-costos/infografias/infografia-costos-siguientes-pasos-gptimage.png):
+completar el recorrido de un servicio, explicitar las reglas, comprobar un mismo cálculo y
+construir una operación funcional con datos y reglas configurables.
+
 ## Órbita Digital
 
 Dar visibilidad a empresas creativas y digitales locales y facilitar el contacto con quienes
@@ -24,6 +28,10 @@ de Negocios. La participación es voluntaria y validada por el Centro; el enfoqu
 un directorio de contacto directo, sin pagos dentro de la plataforma.
 
 [Infografía de Órbita Digital](infografias/infografia-orbita-digital-gptimage.png)
+
+[Siguientes pasos de Órbita Digital](orbita-digital/infografias/infografia-orbita-siguientes-pasos-gptimage.png):
+aprovechar las referencias recibidas, contrastar búsqueda, ficha y contacto, definir historias
+y datos e implementar un recorrido completo mientras se coordinan servidor y dominio.
 
 ## Yo Compro Local
 
@@ -39,3 +47,7 @@ permiten conocer el stock actual, la rotación ni las ventas al consumidor de lo
 [Propuestas de interfaz del docente · 27/10/2026](yo-compro-local/propuestas-ui/2026-10-27/README.md):
 alternativas elaboradas por Diego Obando como apoyo al diseño del equipo, con imágenes, prompts
 y registro de su evolución hacia la identidad de marca del proyecto.
+
+[Siguientes pasos del equipo CRM](yo-compro-local/infografias/infografia-crm-siguientes-pasos-gptimage.png):
+preparar el recorrido, conocer una venta real, contrastar el prototipo, priorizar ajustes y
+construir una operación completa que se pueda registrar, guardar y consultar.
