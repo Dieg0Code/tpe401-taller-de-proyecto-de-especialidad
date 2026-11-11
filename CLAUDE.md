@@ -101,13 +101,21 @@ se saben de antemano:
   subestima el ancho real de Consolas, así que hay que dejar ~5 % de holgura en el ancho.
 - **Color siempre desde `TOKENS`**, nunca un hex suelto. En la práctica el token `guide`
   (`96A3B2`) no se usa: es un gris frío sobre papel cálido y proyectado parece un color que falló.
+- **pptxgenjs 4.0.1 corrompe el texto con varios tramos** (un `addText` con un arreglo de runs de
+  distintos colores): repite `<a:pPr>` antes de cada tramo y el validador .NET lo rechaza, aunque
+  LibreOffice lo muestre bien. El deck de la Clase 17 lo corrige al escribir, dejando un solo `pPr`
+  por párrafo (ver el final de su `.ts`); copiar ese paso si se usan tramos de colores.
+- El resaltado de código colorea el fragmento completo antes de partirlo en líneas: una etiqueta
+  HTML con un atributo por línea ya sale coloreada.
 - El lienzo es 13.333 × 7.5 pulgadas; el margen del módulo es `M = 0.72`.
 - Cada lámina termina en `validateSlide(slide, pptx)`.
 - Si un patrón se repite entre decks, se migra a `slides-system`; no se copia local.
 
 **Al parchear un `.js` de deck, usar un script de Python (`pathlib` + `str.replace` con `assert`),
 no un heredoc de bash.** Los `\n` dentro de las cadenas JS se convierten en saltos literales y
-rompen el archivo con `SyntaxError: Invalid or unexpected token`.
+rompen el archivo con `SyntaxError: Invalid or unexpected token`. El script va en un archivo `.py`,
+no en `python -c` ni en un heredoc: ahí `\n` y `\b` llegan al `.ts` como salto de línea y retroceso
+(un `\b` convertido en retroceso deja una expresión regular que nunca coincide, sin error visible).
 
 ## Evaluaciones
 

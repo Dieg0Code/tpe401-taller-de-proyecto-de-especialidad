@@ -178,17 +178,28 @@ function makeCodeText(code) {
   };
 }
 
+// Tokenize the whole snippet before splitting into lines: constructs that span
+// several lines (an HTML tag with one attribute per line, a block comment, a
+// multi-line string) are only recognized by Prism in their full context.
 function makeCodeLines(code, lang = "html") {
   const grammar = loadPrismLanguage(lang);
-  return String(code || "").split("\n").map((line) => ({
-    segments: tokensToSegments(Prism.tokenize(line, grammar)),
-  }));
+  const segments = tokensToSegments(Prism.tokenize(String(code || ""), grammar));
+  const lines = [{ segments: [] }];
+  segments.forEach(({ text, color }) => {
+    String(text).split("\n").forEach((part, i) => {
+      if (i > 0) lines.push({ segments: [] });
+      if (part) lines[lines.length - 1].segments.push({ text: part, color });
+    });
+  });
+  return lines;
 }
 
 function makeCodeLineRuns(code, lang = "html", fontSize = 11.5) {
-  const grammar = loadPrismLanguage(lang);
-  return String(code || "").split("\n").map((line) => {
-    const runs = tokensToRuns(Prism.tokenize(line, grammar), fontSize);
+  return makeCodeLines(code, lang).map(({ segments }) => {
+    const runs = segments.map(({ text, color }) => ({
+      text,
+      options: { fontFace: "Consolas", color, fontSize },
+    }));
     return runs.length > 0 ? runs : [createRun(" ", "plain", fontSize)];
   });
 }

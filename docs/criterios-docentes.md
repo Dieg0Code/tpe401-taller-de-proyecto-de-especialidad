@@ -62,6 +62,11 @@ instructivos, que en este ramo son el material principal.
 
 ## 4. Composición visual
 
+- **La presentación visual también es un lenguaje.** Forma y contenido tienen igual importancia
+  pedagógica: posición, escala, color, imágenes, iconografía y conexiones comunican relaciones y
+  conducen la atención. Diseñar esa dimensión desde el inicio; no reducirla a decorar texto ya
+  escrito. Revisar que cada decisión visual ayude a comprender y sostenga una clase estética y
+  pedagógica (criterio reforzado por el docente al revisar la clase de seguridad web).
 - La composición se elige según la **función de la idea**: comparar, secuenciar, contener, medir,
   abrir o cerrar. Una contención se dibuja con cajas anidadas; una secuencia, con dirección; una
   cifra, como cifra grande.

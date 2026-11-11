@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { makeCodeRuns, makeCodeSvgData } from "../../src/utils";
+import { makeCodeLines, makeCodeRuns, makeCodeSvgData } from "../../src/utils";
 
 describe("makeCodeRuns", () => {
   it("genera varios colores al resaltar HTML", () => {
@@ -16,6 +16,16 @@ describe("makeCodeRuns", () => {
     );
 
     expect(colors.size).toBeGreaterThan(2);
+  });
+
+  it("colorea una etiqueta HTML partida en varias líneas", () => {
+    const lines = makeCodeLines('<img\n  src="data:x"\n  onerror="a">', "html");
+
+    expect(lines).toHaveLength(3);
+    lines.forEach(({ segments }) => {
+      const colors = new Set(segments.filter((s) => s.text.trim()).map((s) => s.color.toUpperCase()));
+      expect(colors.size).toBeGreaterThan(1);
+    });
   });
 
   it("usa breakLine en vez de runs con salto literal", () => {
