@@ -2,7 +2,7 @@
 
 ## Información General
 
-- Período: 5 de octubre - 9 de diciembre de 2026
+- Período: 5 de octubre - 14 de diciembre de 2026
 - Horario: lunes, martes y miércoles de 08:30 a 10:50
 - Modalidad: presencial, taller práctico. Cada sesión se trabaja sobre el proyecto del equipo
 - Unidades: Unidad 1, Generación de un proyecto de especialidad innovador (36 horas) · Unidad 2,
@@ -60,7 +60,7 @@ en la guía **[La propuesta de proyecto](../guias/propuesta-de-proyecto.md)**.
 | Miércoles 11 de noviembre | Entregable II, avance 1 | El **Lienzo Canvas** del proyecto, con sus nueve bloques, en el formato oficial | No, recibe retroalimentación | [Canvas (PowerPoint)](../docs/aula-virtual/formatos/Formato%20Canvas.pptx) · [Instructivo](../docs/aula-virtual/instructivos/Instructivo%20Elaboraci%C3%B3n%20Lienzo%20Canvas%20y%20Cadena%20de%20Valor.pdf) |
 | Miércoles 25 de noviembre | Entregable II completo | El Canvas corregido, la **cadena de valor** en el formato oficial y el avance del sistema: evidencia de lo que ya funciona | Sí: nota de la Unidad 2 | [Canvas](../docs/aula-virtual/formatos/Formato%20Canvas.pptx) · [Cadena de valor (Word)](../docs/aula-virtual/formatos/Formato%20Cadena%20de%20Valor.docx) · [Instructivo](../docs/aula-virtual/instructivos/Instructivo%20Organizaci%C3%B3n%20Entregable%20II.pdf) |
 | Miércoles 2 de diciembre | Entregable III: **portafolio** | La propuesta completa en su versión final, el sistema con su evidencia y las evidencias del trabajo realizado (fuentes, supuestos y sus revisiones, cotizaciones, matriz FODA, pruebas; entrevistas o encuestas si se realizaron) | Sí: última nota parcial | [Instructivo del portafolio](../docs/aula-virtual/instructivos/Instructivo%20Organizaci%C3%B3n%20y%20Entrega%20del%20Portafolio.pdf) |
-| Miércoles 9 de diciembre | Examen final | La presentación del **Resumen Ejecutivo**: siete láminas y 15 minutos como máximo, seguidos de tres preguntas | Sí: nota del examen | [Resumen Ejecutivo (PowerPoint)](../docs/aula-virtual/formatos/Formato%20Resumen%20Ejecutivo.pptx) · [Instructivo](../docs/aula-virtual/instructivos/Instructivo%20Elaboraci%C3%B3n%20y%20Presentaci%C3%B3n%20Resumen%20Ejecutivo.pdf) |
+| Lunes 14 de diciembre, de 09:00 a 12:00 | Examen final | La presentación del **Resumen Ejecutivo**: siete láminas y 15 minutos como máximo, seguidos de tres preguntas | Sí: nota del examen | [Resumen Ejecutivo (PowerPoint)](../docs/aula-virtual/formatos/Formato%20Resumen%20Ejecutivo.pptx) · [Instructivo](../docs/aula-virtual/instructivos/Instructivo%20Elaboraci%C3%B3n%20y%20Presentaci%C3%B3n%20Resumen%20Ejecutivo.pdf) |
 
 ## Material de referencia
 
@@ -96,4 +96,4 @@ de la propuesta registra lo que se hizo en esa etapa.
 | 7 | 16, 17 y 18 de noviembre | Construcción, segunda parte | Desarrollo y pruebas. Cadena de valor del proyecto y su **proceso crítico** | Cadena de valor |
 | 8 | 23, 24 y 25 de noviembre | Construcción y revisión | El producto mínimo funcionando. Comparación entre lo planificado y lo logrado: recursos, roles y plazos | Cadena de valor y avance del sistema |
 | 9 | 30 de noviembre, 1 y 2 de diciembre | Puesta en marcha | Instalación y pruebas en un entorno de demostración; en la organización si se habilita el acceso. **Plan de socialización** y **gestión del cambio**: preparación de capacitación y manual; trabajo con usuarios si están disponibles. Organización del portafolio, sus evidencias y pendientes de validación | Portafolio |
-| 10 | 7 y 9 de diciembre | Presentación | Preparación y ensayo del Resumen Ejecutivo con la retroalimentación del portafolio. Examen final | Resumen Ejecutivo |
+| 10 y cierre | 7 y 14 de diciembre | Presentación | Preparación y ensayo del Resumen Ejecutivo con la retroalimentación del portafolio. Examen final | Resumen Ejecutivo |
