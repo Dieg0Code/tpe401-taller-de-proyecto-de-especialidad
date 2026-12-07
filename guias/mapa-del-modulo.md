@@ -19,7 +19,7 @@ El **[índice de documentos](../docs/aula-virtual/README.md)** reúne todos los 
 | Miércoles 11 de noviembre | Entregable II, avance 1 | No, recibe retroalimentación |
 | Miércoles 25 de noviembre | Entregable II completo | **Sí: nota de la Unidad 2** |
 | Miércoles 2 de diciembre | Entregable III: portafolio final | **Sí: última nota parcial** |
-| Miércoles 9 de diciembre | Examen final: presentación del Resumen Ejecutivo | **Sí: nota del examen** |
+| Lunes 14 de diciembre, de 09:00 a 12:00 | Examen final: presentación del Resumen Ejecutivo | **Sí: nota del examen** |
 
 ---
 
@@ -312,7 +312,7 @@ presentación.
 - [ ] Se incluyen las evidencias del trabajo realizado y se identifican los pendientes de validación.
 - [ ] Los archivos se abren y cada integrante dispone del mismo portafolio completo para subir.
 
-## 5. Examen final · miércoles 9 de diciembre
+## 5. Examen final · lunes 14 de diciembre, de 09:00 a 12:00
 
 - **Formato para completar:** [Resumen Ejecutivo (PowerPoint)](../docs/aula-virtual/formatos/Formato%20Resumen%20Ejecutivo.pptx).
 - **Instructivo:** [Elaboración y presentación del Resumen Ejecutivo (PDF)](../docs/aula-virtual/instructivos/Instructivo%20Elaboraci%C3%B3n%20y%20Presentaci%C3%B3n%20Resumen%20Ejecutivo.pdf).
