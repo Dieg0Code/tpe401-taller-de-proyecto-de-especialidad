@@ -5,6 +5,8 @@
 **Fuentes:** `clases/semana-01/01/README.md`, `cronograma/README.md` y `guias/mapa-del-modulo.md`.  
 **Generación:** herramienta integrada de imágenes de Codex.
 
+> La imagen publicada al inicio del módulo se conserva como archivo. Para la fecha del examen, consulta el [cronograma vigente](../../../../cronograma/README.md#calendario-de-entregas).
+
 ## Ajuste para la próxima generación
 
 El prompt histórico y la imagen existente son anteriores a la decisión del 05/10/2026. Para
@@ -54,7 +56,7 @@ Bottom milestone sequence with dates, small but clear:
 «28 OCT · Entregable I»
 «25 NOV · Entregable II»
 «2 DIC · Portafolio: sistema + propuesta + evidencias»
-«9 DIC · Examen: Resumen Ejecutivo, 7 láminas, 15 minutos»
+«14 DIC · Examen: Resumen Ejecutivo, 7 láminas, 15 minutos»
 
 Final footer statement in large type:
 «Lo que dice la propuesta debe verse en el sistema.»

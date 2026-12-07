@@ -6,6 +6,8 @@
 - **Modalidad:** Presencial
 - **Docente:** Diego Obando
 
+> **Fecha vigente del examen final: lunes 14 de diciembre, de 09:00 a 12:00.** El PPT, las infografías y el audio publicados al inicio del módulo son material de archivo y pueden mostrar la fecha original. Para planificar la presentación, consulta el [cronograma actualizado](../../../cronograma/README.md#calendario-de-entregas).
+
 ---
 
 # Objetivos de la Clase
@@ -267,7 +269,7 @@ Descarga el formato editable correspondiente y trabaja sobre una copia.
 | Miércoles 11 de noviembre | Entregable II, avance 1 | El Lienzo Canvas | No |
 | Miércoles 25 de noviembre | Entregable II completo | El Canvas corregido, la cadena de valor y el avance del sistema | Sí: nota de la Unidad 2 |
 | Miércoles 2 de diciembre | Entregable III: portafolio | La propuesta completa en su versión final, el sistema y las evidencias del trabajo | Sí: última nota parcial |
-| Miércoles 9 de diciembre | Examen final | La presentación del Resumen Ejecutivo | Sí: nota del examen |
+| Lunes 14 de diciembre, de 09:00 a 12:00 | Examen final | La presentación del Resumen Ejecutivo | Sí: nota del examen |
 
 No hay sesiones el lunes 12 de octubre ni el martes 8 de diciembre, que son feriados.
 
@@ -299,8 +301,8 @@ El **portafolio** es la entrega final de todo el proyecto. Reúne tres cosas:
 - **las evidencias del trabajo**: lo que respalda lo que dice la propuesta, como entrevistas,
   encuestas, cotizaciones, mapas de proceso y la matriz FODA.
 
-El portafolio se entrega una semana antes del examen para que reciba retroalimentación y el equipo
-alcance a usarla en la preparación de su presentación.
+El portafolio se entrega antes del examen, según el cronograma, para que el equipo pueda usar
+su retroalimentación al preparar la presentación.
 
 ### 2.5 El examen final
 

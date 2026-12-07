@@ -92,8 +92,8 @@ sus revisiones, mapas de proceso, presupuestos, informes y pruebas del sistema. 
 pendiente o una prueba entre integrantes del equipo no se presenta como validación con la
 organización.
 
-El portafolio se entrega una semana antes del examen para que reciba retroalimentación y el equipo
-alcance a usarla en la preparación de su presentación.
+El portafolio se entrega antes del examen, según el [calendario de entregas](../cronograma/README.md#calendario-de-entregas),
+para que el equipo pueda usar su retroalimentación al preparar la presentación.
 
 ## El examen final
 

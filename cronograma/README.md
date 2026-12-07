@@ -3,7 +3,7 @@
 ## Información General
 
 - Período: 5 de octubre - 14 de diciembre de 2026
-- Horario: lunes, martes y miércoles de 08:30 a 10:50
+- Horario habitual: lunes, martes y miércoles de 08:30 a 10:50. El examen final tiene un horario especial (ver calendario de entregas).
 - Modalidad: presencial, taller práctico. Cada sesión se trabaja sobre el proyecto del equipo
 - Unidades: Unidad 1, Generación de un proyecto de especialidad innovador (36 horas) · Unidad 2,
   Proyecto de especialidad innovador: propuesta de valor (54 horas)
@@ -96,4 +96,5 @@ de la propuesta registra lo que se hizo en esa etapa.
 | 7 | 16, 17 y 18 de noviembre | Construcción, segunda parte | Desarrollo y pruebas. Cadena de valor del proyecto y su **proceso crítico** | Cadena de valor |
 | 8 | 23, 24 y 25 de noviembre | Construcción y revisión | El producto mínimo funcionando. Comparación entre lo planificado y lo logrado: recursos, roles y plazos | Cadena de valor y avance del sistema |
 | 9 | 30 de noviembre, 1 y 2 de diciembre | Puesta en marcha | Instalación y pruebas en un entorno de demostración; en la organización si se habilita el acceso. **Plan de socialización** y **gestión del cambio**: preparación de capacitación y manual; trabajo con usuarios si están disponibles. Organización del portafolio, sus evidencias y pendientes de validación | Portafolio |
-| 10 y cierre | 7 y 14 de diciembre | Presentación | Preparación y ensayo del Resumen Ejecutivo con la retroalimentación del portafolio. Examen final | Resumen Ejecutivo |
+| 10 | 7 de diciembre | Ensayo | Preparación y ensayo del Resumen Ejecutivo con la retroalimentación del portafolio | Resumen Ejecutivo |
+| Cierre | 14 de diciembre, de 09:00 a 12:00 | Examen final | Presentación evaluada del Resumen Ejecutivo | Resumen Ejecutivo |

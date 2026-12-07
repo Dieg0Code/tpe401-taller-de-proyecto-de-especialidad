@@ -12,6 +12,8 @@ y el software. Si no se concreta, entrega con las evidencias disponibles y los p
 validación declarados. Esta adaptación se desarrolla en las guías y el cronograma; los archivos
 oficiales se conservan como fuente.
 
+**Para el examen final de esta sección**, consulta la [fecha y el horario vigentes](../../cronograma/README.md#calendario-de-entregas). Los instrumentos oficiales que siguen describen el formato y la evaluación.
+
 ## Archivos para construir las entregas
 
 **Descarga el formato editable y trabaja sobre una copia.** El formato se completa; el instructivo

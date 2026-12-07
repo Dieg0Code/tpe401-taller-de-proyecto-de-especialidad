@@ -4,15 +4,17 @@
 **Uso:** mapa general del módulo al comenzar las diez semanas.  
 **Generación:** herramienta integrada de imágenes de Codex.
 
+> La imagen publicada al inicio del módulo se conserva como archivo y puede mostrar la fecha original. Para el examen, consulta el [cronograma vigente](../../../../cronograma/README.md#calendario-de-entregas).
+
 ## Contexto consolidado
 
 - La planificación oficial fija **90 horas**, distribuidas en Unidad 1 (36 h) y Unidad 2 (54 h). La estrategia es Aprendizaje Basado en Proyectos.
 - El docente define como producto **un sistema de software** para una organización real. Los casos concretos los entrega el docente; la ferretería de Osorno es solo un ejemplo conductor.
-- El cronograma 2026 fija **10 semanas**, del 5 de octubre al 9 de diciembre, con equipos de hasta cinco integrantes y sesiones de taller práctico.
+- El cronograma 2026 fija **10 semanas**, con inicio el 5 de octubre y el examen el 14 de diciembre, con equipos de hasta cinco integrantes y sesiones de taller práctico.
 - El desarrollo recorre elección del desafío, descubrimiento con datos, requerimientos y alcance, planificación, diseño de valor y arquitectura, construcción y pruebas, producto mínimo, puesta en marcha y presentación.
 - La **propuesta de proyecto documenta ese mismo software**. Diagnóstico, objetivos, presupuesto, Gantt, Canvas y cadena de valor deben corresponder con lo construido.
 - Los avances del 14 y 21 de octubre y del 11 de noviembre reciben retroalimentación sin nota. El pitch del 27 de octubre integra la evaluación del Entregable I.
-- Las entregas con nota son Entregable I (28 de octubre), Entregable II (25 de noviembre) y portafolio (2 de diciembre). El examen del 9 de diciembre es la presentación del Resumen Ejecutivo, de siete láminas y hasta 15 minutos.
+- Las entregas con nota son Entregable I (28 de octubre), Entregable II (25 de noviembre) y portafolio (2 de diciembre). El lunes 14 de diciembre, de 09:00 a 12:00, el examen consiste en presentar el Resumen Ejecutivo, con siete láminas y hasta 15 minutos de exposición.
 - El portafolio reúne propuesta final corregida, sistema funcional y evidencias. La pauta del Entregable II evalúa Canvas y cadena de valor; el avance del sistema se entrega como evidencia sin indicador propio.
 - Los instrumentos oficiales del aula virtual gobiernan los detalles evaluables cuando difieren de la planificación. La propuesta exige un objetivo general y dos específicos.
 
@@ -73,7 +75,7 @@ Bottom: four milestone columns on an elegant horizontal timeline; clearly distin
 "11 NOV · Avance II · Canvas · retroalimentación"
 "25 NOV · Entregable II · Canvas + cadena de valor + avance del sistema · nota"
 "2 DIC · Entregable III · portafolio: sistema + propuesta + evidencias · nota"
-"9 DIC · Examen · Resumen Ejecutivo · 7 láminas / 15 minutos · nota"
+"14 DIC · Examen · Resumen Ejecutivo · 7 láminas / 15 minutos · nota"
 A tiny annotation by Oct 28: "Pitch: 27 OCT · 90 segundos"
 Footer in bold: "La propuesta cuenta el desarrollo; el software demuestra que ocurrió."
 

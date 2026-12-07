@@ -2,8 +2,10 @@
 
 Material del módulo **Taller de Proyecto de Especialidad** de AIEP, para las carreras de Ingeniería
 de Ejecución en Informática mención Desarrollo de Sistemas y Técnico en Programación y Análisis de
-Sistemas. Se dicta en la sede Osorno, de lunes a miércoles, entre el 5 de octubre y el 9 de
-diciembre de 2026.
+Sistemas. Se dicta en la sede Osorno, de lunes a miércoles, entre el 5 de octubre y el 14 de diciembre de 2026.
+
+**Examen final (Resumen Ejecutivo): lunes 14 de diciembre, de 09:00 a 12:00.**
+Consulta el [calendario de entregas vigente](cronograma/README.md#calendario-de-entregas).
 
 ## De qué se trata
 

@@ -1054,7 +1054,7 @@ function slideCalendario() {
     [6.9, "11 nov", "Entregable II · avance 1", false, true],
     [8.9, "25 nov", "Entregable II", true, false],
     [9.9, "2 dic", "Portafolio", true, true],
-    [10.9, "9 dic", "Examen final", true, false],
+    [10.9, "14 dic", "Examen final", true, false],
   ];
   hitos.forEach(([sem, fecha, nombre, nota, arriba]) => {
     const cx = x0 + (sem - 1) * wSem - 0.06;
@@ -1202,7 +1202,7 @@ function slideEntregableDosPortafolio() {
     color: C.sand,
     lineSpacingMultiple: 1.1,
   });
-  addTakeaway(slide, "El portafolio va una semana antes del examen: su retroalimentación sirve para preparar la presentación.", { y: 6.06, fontSize: 13.5 });
+  addTakeaway(slide, "La retroalimentación del portafolio sirve para preparar la presentación final.", { y: 6.06, fontSize: 13.5 });
   validateSlide(slide, pptx);
 }
 
@@ -1211,7 +1211,7 @@ function slideEntregableDosPortafolio() {
 
 function slideExamen() {
   const { slide } = createSlide("light");
-  addHeader(slide, "Bloque 2 · Miércoles 9 de diciembre", "El examen final tiene dos partes");
+  addHeader(slide, "Bloque 2 · Lunes 14 de diciembre", "El examen final tiene dos partes");
 
   addText(slide, "Se llama Evaluación Integrada de Especialidad: mide si desarrollaste las competencias del perfil de egreso de tu carrera.", {
     x: M,
